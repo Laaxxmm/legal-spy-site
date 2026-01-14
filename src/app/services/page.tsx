@@ -33,7 +33,7 @@ const servicesData: Service[] = [
     id: 1,
     title: "Property Law",
     description: "Expert legal assistance for property-related matters.",
-    icon: Shield,
+    icon: Shield as any,
     details: [
       "Property disputes resolution",
       "Title verification",
